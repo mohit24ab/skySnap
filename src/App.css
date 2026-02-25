@@ -1,84 +1,95 @@
-/* Light blue background */
 body {
+  margin: 0;
   font-family: 'Segoe UI', sans-serif;
-  background: linear-gradient(135deg, #dbefff, #b8e0ff);
+  background: linear-gradient(to bottom, #dfefff, #f3f8ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
 }
 
-/* Perfect center */
-.app {
-  min-height: 100vh;
-  display: grid;
-  place-items: center;
-}
-
-/* Card */
+/* Main Card */
 .weather-container {
-  background: white;
-  padding: 60px;
-  width: 500px;
-  border-radius: 25px;
+  width: 450px;
+  padding: 45px;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0px 20px 40px rgba(100, 150, 255, 0.15);
   text-align: center;
-  box-shadow: 0px 20px 50px rgba(0, 119, 255, 0.25);
+  transition: 0.3s ease;
+}
+
+.weather-container:hover {
+  transform: translateY(-4px);
 }
 
 /* Title */
 .title {
-  font-size: 32px;
-  color: #0a3d62;
+  font-size: 30px;
+  font-weight: 600;
+  color: #2b4c7e;
   margin-bottom: 30px;
 }
 
-/* Search section */
+/* Search Section */
 .search-box {
   display: flex;
   gap: 12px;
-  margin-bottom: 35px;
+  margin-bottom: 30px;
 }
 
 .search-box input {
   flex: 1;
   padding: 14px;
   border-radius: 14px;
-  border: 1px solid #a0d2ff;
-  background-color: #f2f9ff;
-  font-size: 15px;
+  border: 1px solid #cddfff;
+  background: #f5f9ff;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: #89b6ff;
 }
 
 .search-box button {
   padding: 14px 20px;
   border-radius: 14px;
   border: none;
-  background-color: #3498ff;
+  background: #89b6ff;
   color: white;
   font-weight: 500;
   cursor: pointer;
+  transition: 0.3s;
 }
 
 .search-box button:hover {
-  background-color: #1f7ae0;
+  background: #6ea4ff;
 }
 
-/* Weather text */
+/* Weather Info */
 .city-name {
-  font-size: 24px;
-  color: #0a3d62;
+  font-size: 22px;
+  color: #2b4c7e;
+  margin-bottom: 10px;
 }
 
 .temperature {
-  font-size: 50px;
+  font-size: 48px;
   font-weight: bold;
-  color: #1f7ae0;
-  margin: 15px 0;
+  color: #4a7bd1;
+  margin: 10px 0;
 }
 
 .description {
-  color: #555;
+  font-size: 15px;
+  color: #5f6f86;
   margin-bottom: 20px;
 }
 
 .extra-info {
   display: flex;
   justify-content: space-between;
-  font-size: 15px;
-  color: #444;
+  font-size: 14px;
+  color: #5f6f86;
 }

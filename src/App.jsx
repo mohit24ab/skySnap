@@ -27,12 +27,12 @@ function App() {
 
           {weather && (
             <>
-              <h2 className="city-name">{searchCity}</h2>
-              <p className="temperature">{weather.temp}°C</p>
-              <p className="description">{weather.desc}</p>
+              {<h2 className="city-name">📍 {searchCity}</h2>}
+              <p className="temperature">🌡️ {weather.temp}°C</p>
+              <p className="description">🌥️ {weather.desc}</p>
               <div className="extra-info">
-                <p>Humidity: {weather.humidity}%</p>
-                <p>Wind: {weather.wind} km/h</p>
+                <p>Humidity: 💧{weather.humidity}%</p>
+                <p>Wind: 🌬️{weather.wind} km/h</p>
               </div>
             </>
           )}
